@@ -1,0 +1,435 @@
+{
+  "title": "Neon Monsoon",
+  "synthetic": true,
+  "source": "gradeforge/sample.py - original fictional scene list",
+  "scene_count": 7,
+  "total_duration_s": 53.0,
+  "continuity_score": 81.3,
+  "max_jump_limit": 0.5,
+  "guardrail_flags": 4,
+  "guardrail_clamps": 5,
+  "scenes": [
+    {
+      "id": "S01",
+      "mood": "golden_hour",
+      "intent": "Opening: courier on a rooftop at dusk, city waking up",
+      "duration_s": 6.0,
+      "exposure_ev": 0.2,
+      "white_balance_k": 5600.0,
+      "params_final": {
+        "lift": [
+          0.025,
+          0.01,
+          -0.025
+        ],
+        "gamma": [
+          1.1,
+          1.03,
+          0.94
+        ],
+        "gain": [
+          1.0308,
+          0.9517,
+          0.8079
+        ],
+        "saturation": 1.15,
+        "contrast": 1.02,
+        "vibrance": 0.3
+      },
+      "params_before_smoothing": {
+        "lift": [
+          0.025,
+          0.01,
+          -0.025
+        ],
+        "gamma": [
+          1.1,
+          1.03,
+          0.94
+        ],
+        "gain": [
+          1.0308,
+          0.9517,
+          0.8079
+        ],
+        "saturation": 1.15,
+        "contrast": 1.02,
+        "vibrance": 0.3
+      },
+      "flags": [],
+      "clamps": [],
+      "lut_file": "luts/s01_golden_hour.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s01_golden_hour.cube':interp=tetrahedral,eq=saturation=1.1500:contrast=1.0200,vibrance=intensity=0.3000"
+    },
+    {
+      "id": "S02",
+      "mood": "warm_romance",
+      "intent": "Tea stall meeting, first conversation, soft warmth",
+      "duration_s": 8.0,
+      "exposure_ev": 0.0,
+      "white_balance_k": 4800.0,
+      "params_final": {
+        "lift": [
+          0.03,
+          0.015,
+          -0.01
+        ],
+        "gamma": [
+          1.08,
+          1.04,
+          0.98
+        ],
+        "gain": [
+          1.0171,
+          1.0,
+          0.9525
+        ],
+        "saturation": 1.08,
+        "contrast": 0.96,
+        "vibrance": 0.18
+      },
+      "params_before_smoothing": {
+        "lift": [
+          0.03,
+          0.015,
+          -0.01
+        ],
+        "gamma": [
+          1.08,
+          1.04,
+          0.98
+        ],
+        "gain": [
+          1.0171,
+          1.0,
+          0.9525
+        ],
+        "saturation": 1.08,
+        "contrast": 0.96,
+        "vibrance": 0.18
+      },
+      "flags": [],
+      "clamps": [],
+      "lut_file": "luts/s02_warm_romance.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s02_warm_romance.cube':interp=tetrahedral,eq=saturation=1.0800:contrast=0.9600,vibrance=intensity=0.1800"
+    },
+    {
+      "id": "S03",
+      "mood": "warm_romance",
+      "intent": "Close two-shot, promise made before the rain",
+      "duration_s": 7.0,
+      "exposure_ev": -0.2,
+      "white_balance_k": 5000.0,
+      "params_final": {
+        "lift": [
+          0.0301,
+          0.014,
+          -0.0087
+        ],
+        "gamma": [
+          1.0796,
+          1.0377,
+          0.983
+        ],
+        "gain": [
+          1.0982,
+          1.0662,
+          1.0163
+        ],
+        "saturation": 1.0804,
+        "contrast": 0.9653,
+        "vibrance": 0.1794
+      },
+      "params_before_smoothing": {
+        "lift": [
+          0.03,
+          0.015,
+          -0.01
+        ],
+        "gamma": [
+          1.08,
+          1.04,
+          0.98
+        ],
+        "gain": [
+          1.098,
+          1.0718,
+          1.0142
+        ],
+        "saturation": 1.08,
+        "contrast": 0.96,
+        "vibrance": 0.18
+      },
+      "flags": [],
+      "clamps": [],
+      "lut_file": "luts/s03_warm_romance.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s03_warm_romance.cube':interp=tetrahedral,eq=saturation=1.0804:contrast=0.9653,vibrance=intensity=0.1794"
+    },
+    {
+      "id": "S04",
+      "mood": "neon_cyberpunk",
+      "intent": "JARRING CUT BY DESIGN: neon alley chase in the rain",
+      "duration_s": 9.0,
+      "exposure_ev": 0.3,
+      "white_balance_k": 7200.0,
+      "params_final": {
+        "lift": [
+          0.0319,
+          -0.0376,
+          0.0567
+        ],
+        "gamma": [
+          1.0548,
+          0.9245,
+          1.1316
+        ],
+        "gain": [
+          1.1044,
+          0.7967,
+          1.1297
+        ],
+        "saturation": 1.0848,
+        "contrast": 1.2322,
+        "vibrance": 0.139
+      },
+      "params_before_smoothing": {
+        "lift": [
+          0.035,
+          -0.04,
+          0.06
+        ],
+        "gamma": [
+          1.06,
+          0.92,
+          1.14
+        ],
+        "gain": [
+          1.1075,
+          0.7751,
+          1.1259
+        ],
+        "saturation": 1.1,
+        "contrast": 1.24,
+        "vibrance": 0.15
+      },
+      "flags": [
+        "skin hue deviation 11 deg - saturation/vibrance capped to protect skin tones"
+      ],
+      "clamps": [
+        "saturation 1.420 capped to 1.10 (skin guardrail)",
+        "vibrance 0.550 capped to 0.15 (skin guardrail)"
+      ],
+      "lut_file": "luts/s04_neon_cyberpunk.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s04_neon_cyberpunk.cube':interp=tetrahedral,eq=saturation=1.0848:contrast=1.2322,vibrance=intensity=0.1390"
+    },
+    {
+      "id": "S05",
+      "mood": "cold_thriller",
+      "intent": "Interrogation room, one bare bulb, dread",
+      "duration_s": 8.0,
+      "exposure_ev": -0.4,
+      "white_balance_k": 6800.0,
+      "params_final": {
+        "lift": [
+          -0.025,
+          -0.0077,
+          0.0184
+        ],
+        "gamma": [
+          0.9514,
+          0.9733,
+          1.0262
+        ],
+        "gain": [
+          0.9968,
+          1.0485,
+          1.1605
+        ],
+        "saturation": 0.8603,
+        "contrast": 1.1753,
+        "vibrance": -0.0308
+      },
+      "params_before_smoothing": {
+        "lift": [
+          -0.03,
+          -0.01,
+          0.015
+        ],
+        "gamma": [
+          0.94,
+          0.97,
+          1.02
+        ],
+        "gain": [
+          1.0445,
+          1.1257,
+          1.2506
+        ],
+        "saturation": 0.78,
+        "contrast": 1.18,
+        "vibrance": -0.1
+      },
+      "flags": [],
+      "clamps": [],
+      "lut_file": "luts/s05_cold_thriller.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s05_cold_thriller.cube':interp=tetrahedral,eq=saturation=0.8603:contrast=1.1753,vibrance=intensity=-0.0308"
+    },
+    {
+      "id": "S06",
+      "mood": "teal_orange_blockbuster",
+      "intent": "OVEREXPOSED BY DESIGN: midday rooftop escape",
+      "duration_s": 5.0,
+      "exposure_ev": 1.8,
+      "white_balance_k": 5900.0,
+      "params_final": {
+        "lift": [
+          -0.017,
+          0.0064,
+          0.0236
+        ],
+        "gamma": [
+          0.9741,
+          0.9945,
+          1.0292
+        ],
+        "gain": [
+          0.8006,
+          0.8112,
+          0.8342
+        ],
+        "saturation": 1.1144,
+        "contrast": 1.1472,
+        "vibrance": 0.1924
+      },
+      "params_before_smoothing": {
+        "lift": [
+          -0.015,
+          0.01,
+          0.025
+        ],
+        "gamma": [
+          0.98,
+          1.0,
+          1.03
+        ],
+        "gain": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "saturation": 1.18,
+        "contrast": 1.14,
+        "vibrance": 0.25
+      },
+      "flags": [
+        "overexposed by +1.8 EV - gain pulled down, reshoot/regenerate advised",
+        "highlight clipping 18.0% - detail there cannot be recovered by a grade",
+        "mean luma 0.78 is very bright"
+      ],
+      "clamps": [
+        "gain 0.577 clamped to 0.750",
+        "gain 0.547 clamped to 0.750",
+        "gain 0.503 clamped to 0.750"
+      ],
+      "lut_file": "luts/s06_teal_orange_blockbuster.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s06_teal_orange_blockbuster.cube':interp=tetrahedral,eq=saturation=1.1144:contrast=1.1472,vibrance=intensity=0.1924"
+    },
+    {
+      "id": "S07",
+      "mood": "teal_orange_blockbuster",
+      "intent": "Finale: dawn chase resolves, teal/orange hero grade",
+      "duration_s": 10.0,
+      "exposure_ev": 0.1,
+      "white_balance_k": 6100.0,
+      "params_final": {
+        "lift": [
+          -0.015,
+          0.01,
+          0.025
+        ],
+        "gamma": [
+          0.98,
+          1.0,
+          1.03
+        ],
+        "gain": [
+          1.048,
+          0.9853,
+          0.9008
+        ],
+        "saturation": 1.18,
+        "contrast": 1.14,
+        "vibrance": 0.25
+      },
+      "params_before_smoothing": {
+        "lift": [
+          -0.015,
+          0.01,
+          0.025
+        ],
+        "gamma": [
+          0.98,
+          1.0,
+          1.03
+        ],
+        "gain": [
+          1.048,
+          0.9853,
+          0.9008
+        ],
+        "saturation": 1.18,
+        "contrast": 1.14,
+        "vibrance": 0.25
+      },
+      "flags": [],
+      "clamps": [],
+      "lut_file": "luts/s07_teal_orange_blockbuster.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s07_teal_orange_blockbuster.cube':interp=tetrahedral,eq=saturation=1.1800:contrast=1.1400,vibrance=intensity=0.2500"
+    }
+  ],
+  "cuts": [
+    {
+      "from": "S01",
+      "to": "S02",
+      "jump_before": 0.1982,
+      "jump_after": 0.1982,
+      "jarring_before": false
+    },
+    {
+      "from": "S02",
+      "to": "S03",
+      "jump_before": 0.1199,
+      "jump_after": 0.1183,
+      "jarring_before": false
+    },
+    {
+      "from": "S03",
+      "to": "S04",
+      "jump_before": 0.5197,
+      "jump_after": 0.4864,
+      "jarring_before": true
+    },
+    {
+      "from": "S04",
+      "to": "S05",
+      "jump_before": 0.5565,
+      "jump_after": 0.4284,
+      "jarring_before": true
+    },
+    {
+      "from": "S05",
+      "to": "S06",
+      "jump_before": 0.7746,
+      "jump_after": 0.5,
+      "jarring_before": true
+    },
+    {
+      "from": "S06",
+      "to": "S07",
+      "jump_before": 0.3931,
+      "jump_after": 0.305,
+      "jarring_before": false
+    }
+  ],
+  "honest_scope": "GradeForge compiles grades, .cube LUTs and ffmpeg filter strings from scene metadata; ffmpeg/GPU backends apply them to footage. Mood presets are deterministic starting points, not a human colorist."
+}

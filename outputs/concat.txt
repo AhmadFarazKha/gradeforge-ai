@@ -1,0 +1,9 @@
+# GradeForge AI concat manifest - graded clips in timeline order
+file 's01_graded.mp4'
+file 's02_graded.mp4'
+file 's03_graded.mp4'
+file 's04_graded.mp4'
+file 's05_graded.mp4'
+file 's06_graded.mp4'
+file 's07_graded.mp4'
+# Join with: ffmpeg -f concat -safe 0 -i concat.txt -c copy final.mp4

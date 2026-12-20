@@ -1,0 +1,77 @@
+{
+  "title": "Neon Monsoon",
+  "total_duration_s": 53.0,
+  "continuity_score": 81.3,
+  "scenes": [
+    {
+      "id": "S01",
+      "mood": "golden_hour",
+      "duration_s": 6.0,
+      "lut_file": "luts/s01_golden_hour.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s01_golden_hour.cube':interp=tetrahedral,eq=saturation=1.1500:contrast=1.0200,vibrance=intensity=0.3000",
+      "ffmpeg_command": "ffmpeg -i s01_input.mp4 -vf \"lut3d=file='luts/s01_golden_hour.cube':interp=tetrahedral,eq=saturation=1.1500:contrast=1.0200,vibrance=intensity=0.3000\" -c:a copy s01_graded.mp4",
+      "flags": []
+    },
+    {
+      "id": "S02",
+      "mood": "warm_romance",
+      "duration_s": 8.0,
+      "lut_file": "luts/s02_warm_romance.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s02_warm_romance.cube':interp=tetrahedral,eq=saturation=1.0800:contrast=0.9600,vibrance=intensity=0.1800",
+      "ffmpeg_command": "ffmpeg -i s02_input.mp4 -vf \"lut3d=file='luts/s02_warm_romance.cube':interp=tetrahedral,eq=saturation=1.0800:contrast=0.9600,vibrance=intensity=0.1800\" -c:a copy s02_graded.mp4",
+      "flags": []
+    },
+    {
+      "id": "S03",
+      "mood": "warm_romance",
+      "duration_s": 7.0,
+      "lut_file": "luts/s03_warm_romance.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s03_warm_romance.cube':interp=tetrahedral,eq=saturation=1.0804:contrast=0.9653,vibrance=intensity=0.1794",
+      "ffmpeg_command": "ffmpeg -i s03_input.mp4 -vf \"lut3d=file='luts/s03_warm_romance.cube':interp=tetrahedral,eq=saturation=1.0804:contrast=0.9653,vibrance=intensity=0.1794\" -c:a copy s03_graded.mp4",
+      "flags": []
+    },
+    {
+      "id": "S04",
+      "mood": "neon_cyberpunk",
+      "duration_s": 9.0,
+      "lut_file": "luts/s04_neon_cyberpunk.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s04_neon_cyberpunk.cube':interp=tetrahedral,eq=saturation=1.0848:contrast=1.2322,vibrance=intensity=0.1390",
+      "ffmpeg_command": "ffmpeg -i s04_input.mp4 -vf \"lut3d=file='luts/s04_neon_cyberpunk.cube':interp=tetrahedral,eq=saturation=1.0848:contrast=1.2322,vibrance=intensity=0.1390\" -c:a copy s04_graded.mp4",
+      "flags": [
+        "skin hue deviation 11 deg - saturation/vibrance capped to protect skin tones"
+      ]
+    },
+    {
+      "id": "S05",
+      "mood": "cold_thriller",
+      "duration_s": 8.0,
+      "lut_file": "luts/s05_cold_thriller.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s05_cold_thriller.cube':interp=tetrahedral,eq=saturation=0.8603:contrast=1.1753,vibrance=intensity=-0.0308",
+      "ffmpeg_command": "ffmpeg -i s05_input.mp4 -vf \"lut3d=file='luts/s05_cold_thriller.cube':interp=tetrahedral,eq=saturation=0.8603:contrast=1.1753,vibrance=intensity=-0.0308\" -c:a copy s05_graded.mp4",
+      "flags": []
+    },
+    {
+      "id": "S06",
+      "mood": "teal_orange_blockbuster",
+      "duration_s": 5.0,
+      "lut_file": "luts/s06_teal_orange_blockbuster.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s06_teal_orange_blockbuster.cube':interp=tetrahedral,eq=saturation=1.1144:contrast=1.1472,vibrance=intensity=0.1924",
+      "ffmpeg_command": "ffmpeg -i s06_input.mp4 -vf \"lut3d=file='luts/s06_teal_orange_blockbuster.cube':interp=tetrahedral,eq=saturation=1.1144:contrast=1.1472,vibrance=intensity=0.1924\" -c:a copy s06_graded.mp4",
+      "flags": [
+        "overexposed by +1.8 EV - gain pulled down, reshoot/regenerate advised",
+        "highlight clipping 18.0% - detail there cannot be recovered by a grade",
+        "mean luma 0.78 is very bright"
+      ]
+    },
+    {
+      "id": "S07",
+      "mood": "teal_orange_blockbuster",
+      "duration_s": 10.0,
+      "lut_file": "luts/s07_teal_orange_blockbuster.cube",
+      "ffmpeg_filter": "lut3d=file='luts/s07_teal_orange_blockbuster.cube':interp=tetrahedral,eq=saturation=1.1800:contrast=1.1400,vibrance=intensity=0.2500",
+      "ffmpeg_command": "ffmpeg -i s07_input.mp4 -vf \"lut3d=file='luts/s07_teal_orange_blockbuster.cube':interp=tetrahedral,eq=saturation=1.1800:contrast=1.1400,vibrance=intensity=0.2500\" -c:a copy s07_graded.mp4",
+      "flags": []
+    }
+  ],
+  "concat": "ffmpeg -f concat -safe 0 -i concat.txt -c copy final.mp4"
+}

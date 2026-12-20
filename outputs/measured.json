@@ -1,0 +1,57 @@
+{
+  "sample": "original fictional scene list (gradeforge/sample.py): 7 scenes, designed jarring romance->neon cut, overexposed rooftop scene, skin-hue deviation scene",
+  "scenes": 7,
+  "total_duration_s": 53.0,
+  "continuity_score": 81.3,
+  "max_jump_limit": 0.5,
+  "cuts": [
+    {
+      "cut": "S01->S02",
+      "jump_before": 0.1982,
+      "jump_after": 0.1982,
+      "jarring_before": false
+    },
+    {
+      "cut": "S02->S03",
+      "jump_before": 0.1199,
+      "jump_after": 0.1183,
+      "jarring_before": false
+    },
+    {
+      "cut": "S03->S04",
+      "jump_before": 0.5197,
+      "jump_after": 0.4864,
+      "jarring_before": true
+    },
+    {
+      "cut": "S04->S05",
+      "jump_before": 0.5565,
+      "jump_after": 0.4284,
+      "jarring_before": true
+    },
+    {
+      "cut": "S05->S06",
+      "jump_before": 0.7746,
+      "jump_after": 0.5,
+      "jarring_before": true
+    },
+    {
+      "cut": "S06->S07",
+      "jump_before": 0.3931,
+      "jump_after": 0.305,
+      "jarring_before": false
+    }
+  ],
+  "jarring_cuts_smoothed": 3,
+  "max_jump_before": 0.7746,
+  "max_jump_after": 0.5,
+  "guardrail_flags": 4,
+  "guardrail_clamps": 5,
+  "lut_files": 7,
+  "lut_size": 17,
+  "lut_entries_each": 4913,
+  "lut_bytes_total": 930002,
+  "ffmpeg_lut_render_verified": true,
+  "compile_runtime_ms_incl_luts": 153.1,
+  "runtime_dependencies": 0
+}
