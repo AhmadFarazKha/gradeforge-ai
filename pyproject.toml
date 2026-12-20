@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gradeforge-ai"
+version = "1.0.0"
+description = "Cinematic color-grade compiler for AI-generated video: mood presets (teal-orange, warm romance, cold thriller, neon cyberpunk, golden hour), lift/gamma/gain + saturation/contrast/vibrance, continuity smoothing across cuts, skin-tone/exposure guardrails, real .cube 3D LUTs, ffmpeg lut3d/eq/vibrance filter strings and QC reports. Pure Python stdlib."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = [
+    "generative-ai",
+    "ai-video",
+    "color-grading",
+    "lut",
+    "ffmpeg",
+    "cinematic",
+    "python",
+]
+# The compiler itself has zero runtime dependencies (pure stdlib).
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["Pillow>=10"]
+
+[project.scripts]
+gradeforge = "gradeforge.cli:main"
+
+[tool.setuptools]
+packages = ["gradeforge"]
